@@ -1,4 +1,10 @@
 # GUI Examples
+| Example | State | Notes |
+|---|---|---|
+| controls_test_suite.bmx | :lady_beetle: | Buggy |
+| image_exporter.bmx      | :adhesive_bandage: | Buggy, but fix available (see below) |
+| portable_window.bmx     | :white_check_mark: | |
+| scroll_panel.bmx        | :lady_beetle: | Buggy |
 
 ## :lady_beetle: gui/controls_test_suite.bmx
 | State | Issue | Solution |
