@@ -1,14 +1,15 @@
+# Welcome
 Welcome to the BlitzMax Binding for Raylib Wiki.
 This review is based on ray.mod dated 22 SEP 2025 and BlitzMax 0.156.3.58.
 
-# Examples
-| Example   | State             | 
+## Examples
+| Examples                | State             | 
 |---|---|
-| audio/*   | :exclamation: TBC | 
-| core/*    | :exclamation: TBC |
-| [gui/*]([[gui examples]])     | :lady_beetle: Buggy |
-| models/*  | :exclamation: TBC |
-| shaders/* | :exclamation: TBC |
-| shapes/*  | :exclamation: TBC |
-| text/*    | :exclamation: TBC |
-| textures/*| :exclamation: TBC |
+| [[audio/*\|audio examples]] | :exclamation: TBC | 
+| [[core/*\|core examples]] | :exclamation: TBC |
+| [[gui/*\|gui examples]] | :lady_beetle: Buggy |
+| [[models/*\|models examples]] | :exclamation: TBC |
+| [[shaders/*\|shaders examples]] | :exclamation: TBC |
+| [[shapes/*\|shapes examples]] | :exclamation: TBC |
+| [[text/*\|text examples]] | :exclamation: TBC |
+| [[textures/*\|textures examples]] | :exclamation: TBC |
