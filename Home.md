@@ -8,7 +8,7 @@ This review is based on ray.mod dated 22 SEP 2025 and BlitzMax 0.156.3.58 on Lin
 | [[audio/*\|audio examples]]       | :lady_beetle: Buggy | 
 | [[core/*\|core examples]]         | :white_check_mark: |
 | [[gui/*\|gui examples]]           | :lady_beetle: Buggy |
-| [[models/*\|models examples]]     | :exclamation: TBC |
+| [[models/*\|models examples]]     | :lady_beetle: Buggy |
 | [[shaders/*\|shaders examples]]   | :exclamation: TBC |
 | [[shapes/*\|shapes examples]]     | :exclamation: TBC |
 | [[text/*\|text examples]]         | :exclamation: TBC |
