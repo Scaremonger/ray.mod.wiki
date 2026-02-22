@@ -1,10 +1,11 @@
 # Text Examples
-
-## :question: text_font_filters.bmx
-## :question: text_font_spritefont.bmx
-## :question: text_rectangle_bounds.bmx
-## :question: text_font_loading.bmx
-## :question: text_input_box.bmx
-## :question: text_writing_anim.bmx
-## :question: text_font_sdf.bmx
-## :question: text_raylib_fonts.bmx
+| Example | State | Notes |
+|---|---|---|
+| text_font_filters.bmx     | :white_check_mark: | |
+| text_font_loading.bmx     | :white_check_mark: | |
+| text_font_sdf.bmx         | :white_check_mark: | |
+| text_font_spritefont.bmx  | :white_check_mark: | |
+| text_input_box.bmx        | :white_check_mark: | |
+| text_raylib_fonts.bmx     | :white_check_mark: | |
+| text_rectangle_bounds.bmx | :white_check_mark: | |
+| text_writing_anim.bmx     | :white_check_mark: | |
