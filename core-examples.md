@@ -1,12 +1,13 @@
 # Core Examples
-
-## :question: core_2d_camera.bmx
-## :question: core_basic_window.bmx
-## :question: core_3d_camera_first_person.bmx
-## :question: core_random_values.bmx
-## :question: core_3d_camera_free.bmx
-## :question: core_scissor_test.bmx
-## :question: core_3d_camera_mode.bmx
-## :question: core_window_letterbox.bmx
-## :question: core_3d_picking.bmx
-## :question: core_world_screen.bmx
+| Example | State | Notes |
+|---|---|---|
+| core_basic_window.bmx           | :white_check_mark: | |
+| core_random_values.bmx          | :white_check_mark: | |
+| core_scissor_test.bmx           | :white_check_mark: | |
+| core_window_letterbox.bmx       | :white_check_mark: | |
+| core_world_screen.bmx           | :white_check_mark: | |
+| core_2d_camera.bmx              | :white_check_mark: | |
+| core_3d_camera_first_person.bmx | :white_check_mark: | |
+| core_3d_camera_free.bmx         | :white_check_mark: | |
+| core_3d_camera_mode.bmx         | :white_check_mark: | |
+| core_3d_picking.bmx             | :white_check_mark: | |
