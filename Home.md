@@ -10,6 +10,6 @@ This review is based on ray.mod dated 22 SEP 2025 and BlitzMax 0.156.3.58 on Lin
 | [[gui/*\|gui examples]]           | :lady_beetle: Buggy |
 | [[models/*\|models examples]]     | :lady_beetle: Buggy |
 | [[shaders/*\|shaders examples]]   | :white_check_mark: |
-| [[shapes/*\|shapes examples]]     | :exclamation: TBC |
+| [[shapes/*\|shapes examples]]     | :white_check_mark: |
 | [[text/*\|text examples]]         | :exclamation: TBC |
 | [[textures/*\|textures examples]] | :exclamation: TBC |
